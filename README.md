@@ -59,6 +59,36 @@ How did your design absorb the change? List the classes your feature actually to
 Our design absorbed the change well, adding the login manager only affected the main class mostly. It was a fairly seamless integration. We weren't able to provide a secure way of being able to change the password, we do have a method to change it. Between here and our final deliverable we should have a method for it.
 
 
+### D4 | How to Compile and Run
+Import the Emergency Ready project into Eclipse or another Java IDE.
+
+Make sure the project is using the correct Java version and that the required student.jar library is included in the build path.
+
+Open src/Main.java.
+
+Right-click the file and select Run As → Java Application.
+
+To Run Tests - Right-click the file and select Run As → JUnit Test.
 
 #### Generative AI's Role In This Project
 GenAI assisted us throughout the entirety of this project, from the construction of our scope to the revision of our MVP. In this deliverable, GenAI was used to provide suggestions on method implementation and as a guide to better understand the usage of a scanner. GenAI was used exclusively as a tool, not as a replacement of work.
+
+## Final Work Distribution and Attribution
+
+| Class / Test File | Team Member(s) | Contribution |
+|---|---|---|
+| Main.java | Madison | Wrote the main entry point for the program. |
+| EmergencyReady.java | Madison, Noah | Madison developed the controller; Noah helped connect and implement authentication features. |
+| EmergencyReadyTest.java | Madison, Noah | Created and reviewed tests for the application. |
+| EmergencyReadyView.java | Madison | Created the user interface and menu displays. |
+| LoginManager.java | Madison, Romeo, Noah | Developed the login system; Noah helped implement account creation, password changing, and file storage. |
+| LoginManagerTest.java | Noah, Romeo | Created and reviewed authentication tests. |
+| Patient.java | Romeo, Noah | Worked on patient information and related methods. |
+| PatientTest.java | Romeo, Noah | Tested patient construction, information, and behavior. |
+| PatientDeque.java | Romeo, Noah | Implemented and reviewed the patient waiting list. |
+| PatientDequeTest.java | Romeo, Noah | Tested adding, removing, and accessing patients. |
+| InputHandler.java | Madison, Noah | Developed and reviewed reusable input handling. |
+
+# Generative AI's Role Since Deliverable 4
+
+GenAI was used primarily to help polish writing, improve explanations, and provide suggestions for organizing the README and project documentation. It also helped us review wording, make instructions clearer, and brainstorm possible improvements to the project. GenAI served as a writing and brainstorming tool, while the group made the final decisions about what to include.

@@ -81,8 +81,8 @@ GenAI assisted us throughout the entirety of this project, from the construction
 | EmergencyReady.java | Madison, Noah | Madison developed the controller; Noah helped connect and implement authentication features. |
 | EmergencyReadyTest.java | Madison, Noah | Created and reviewed tests for the application. |
 | EmergencyReadyView.java | Madison | Created the user interface and menu displays. |
-| LoginManager.java | Madison, Romeo, Noah | Developed the login system; Noah helped implement account creation, password changing, and file storage. |
-| LoginManagerTest.java | Noah, Romeo | Created and reviewed authentication tests. |
+| LoginManager.java | Noah | Developed the login system; Noah helped implement account creation, password changing, and file storage. |
+| LoginManagerTest.java | Noah,  | Created and reviewed authentication tests. |
 | Patient.java | Romeo, Noah | Worked on patient information and related methods. |
 | PatientTest.java | Romeo, Noah | Tested patient construction, information, and behavior. |
 | PatientDeque.java | Romeo, Noah | Implemented and reviewed the patient waiting list. |

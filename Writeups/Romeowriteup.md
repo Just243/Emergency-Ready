@@ -10,3 +10,6 @@ it simplifies each class and improves structure, but now I learned that it is an
 part of programming design principle. MVC was helpful almost all the way through as the seperation 
 helped us divide tasking better, but it also got a little bit in the way when we were implementing a 
 stretch goal which most of the time required changes of all aspects of the MVC.
+
+personally as the weeks went on I relied less on AI as I wanted to think creatively and be able to write
+out the code myself, I think that approach paid off as I was able to learn a lot
